@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Falling Figures</title>
+  </head>
+  <body>
+    <div id="stats">
+      <span>Shapes: <b id="count">0</b></span>
+      <span>Area: <b id="area">0</b> px²</span>
+    </div>
+
+    <div id="canvas-wrapper"></div>
+
+    <div id="controls">
+      <label>
+        Shapes/sec:
+        <button id="shapes-minus">−</button>
+        <span class="val" id="shapes-per-second-value">1</span>
+        <button id="shapes-plus">+</button>
+      </label>
+      <label>
+        Gravity:
+        <button id="gravity-minus">−</button>
+        <span class="val" id="gravity-value">3.0</span>
+        <button id="gravity-plus">+</button>
+      </label>
+    </div>
+
+    <div id="hint">Space — pause &nbsp;|&nbsp; R — restart</div>
+  </body>
+</html>

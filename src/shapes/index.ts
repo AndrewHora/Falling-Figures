@@ -1,0 +1,9 @@
+export { Shape } from './Shape';
+export { CircleShape } from './CircleShape';
+export { EllipseShape } from './EllipseShape';
+export { RectangleShape } from './RectangleShape';
+export { TriangleShape } from './TriangleShape';
+export { PentagonShape } from './PentagonShape';
+export { HexagonShape } from './HexagonShape';
+export { EllipseCloudShape } from './EllipseCloudShape';
+export { ShapeFactory } from './ShapeFactory';
